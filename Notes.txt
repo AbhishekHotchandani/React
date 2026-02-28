@@ -1,0 +1,61 @@
+React
+-> React is a Library  created by facebook which focuses on what u want to show on the ui 
+for routuing we need  another library we can integrate react with  another framework like nextjs
+
+1. component based architecture 
+-> in React each and everything is divided into small parts where each part or block is a component 
+components are written once and used multiple times they are the building blocks 
+this architecture enhance reusability 
+every component in react is a function they are called as functional component 
+
+2. Declarative Syntax (JSX javascript xml)
+-> vanaila js is an example of imperative launguage here we tell browser how to do the things step by step
+declarative (React) telling react what we want the UI to look like 
+react uses the concept of virtual DOM
+
+3. State Driven
+-> here state means a value of something/variable example there is a variable holding 4 different values later on due to some user action now the variable holds 2 different value 
+so the value of variable changed meaning the state has changed 
+state means value of variables
+react keeps the ui in sync with the state 
+
+
+Concept of Import and Export 
+import are of two types Named and Default 
+import statement has to be written inside a module and a module is declared in the html file usimg type =module
+
+Named imports
+-> are written with currly braces
+
+default export
+-> are written without curly braces and only one function can be default inside the js file/module 
+
+
+
+
+
+WORKING OF REACT 
+react always render each and everything inside container that  so have a index.html and make a div root 
+
+1.index.html is the canvas 
+2.index.js is doing the rendering part on canvas 
+3.app.js (component) is being rendered on the canvas any changes u want to see on the screen should be done in app.js
+
+
+what is Library
+what is framework
+difference between library and framework
+what is babel
+
+what is npx?
+
+
+package.json package-lock.json 
+these files conmtain the list of dependencies along with their versions which needs to be installed 
+ 
+ node modules 
+ all the external libraries or packages mentioned in package.json are downloaded inside this folder 
+
+
+ passing of data from parents to child is called as properties 
+ props are immutable 
